@@ -39,4 +39,43 @@
     border-radius: 6px;
 }
 
-/* css partie footer */
+.carte-activite {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte-activite:hover {
+        transform: scale(1.03);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/*effet blur sur les cartes d'activités*/
+.card {
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover img {
+    filter: blur(1.5px);
+    transform: scale(1.05);
+}
+
+.qui-sommes-nous {
+    background-color: #f4f9fb;
+    border-left: 4px solid #0d6efd;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.qui-sommes-nous p {
+    line-height: 1.7;
+    color: #333;
+}
