@@ -1,0 +1,42 @@
+
+.navbar-voyage {
+    background-color: #0b3954;
+}
+
+.badge-voyage {
+    background-color: #087e8b;
+    color: #ffffff;
+    font-size: 0.95rem;
+    padding: 0.5em 0.9em;
+}
+
+.btn-voyage {
+    background-color: #ff5a5f;
+    border-color: #ff5a5f;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-voyage:hover {
+    background-color: #e0484d;
+    border-color: #e0484d;
+    color: #ffffff;
+}
+
+.image-voyage {
+    background-image: linear-gradient(rgba(11, 57, 84, 0.45), rgba(11, 57, 84, 0.55)), url("images/cap-bon\ intro.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 450px;
+    padding: 4rem 0;
+}
+
+.logo-navbar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* css partie footer */
