@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap Bon Explorer · Accueil</title>
+    <title>Cap Bon Explorer · Réservation</title>
     <link rel="stylesheet" href="vendor/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -29,44 +29,140 @@
                 </div>
             </div>
         </nav>
-        <div class="image-voyage text-white d-flex align-items-center">
-            <div class="container">
-                <span class="badge badge-voyage mb-3">Voyage &amp; Découverte · Cap Bon</span> <!--&amp; pour afficher "&"-->
-                <h1 class="display-4 fw-bold">Cap Bon Explorer</h1>
-                <p class="lead mb-4">Découvrez les beaux paysages, l'histoire et les traditions du Cap Bon. Choisissez une activité et préparez votre visite facilement !</p>
-                <a href="activites.html" class="btn btn-voyage btn-lg">Découvrir les activités</a>
-            </div>
-        </div>
     </header>
-    <main></main>
+    <main>
+        <section class="container my-5">
+            <h1 class="text-center mb-3">Simulateur de réservation</h1>
+            <p class="text-center text-muted mb-4">
+                Simulez votre demande de sortie dans le Cap Bon et consultez le calcul du tarif en temps réel.
+            </p>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <form id="form-reservation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label">Nom *</label>
+                                <input type="text" id="nom" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="prenom" class="form-label">Prénom *</label>
+                                <input type="text" id="prenom" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Adresse e-mail *</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telephone" class="form-label">Téléphone *</label>
+                                <input type="tel" id="telephone" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="activite" class="form-label">Activité choisie *</label>
+                                <select id="activite" class="form-select" required>
+                                    <option value="A01" data-prix="20" data-titre="Découverte de la médina — Nabeul">Découverte de la médina — Nabeul (20 TND)</option>
+                                    <option value="A02" data-prix="35" data-titre="Atelier d’initiation à la poterie — Nabeul">Atelier d’initiation à la poterie — Nabeul (35 TND)</option>
+                                    <option value="A03" data-prix="30" data-titre="Parcours découverte de Kerkouane — Kerkouane">Parcours découverte de Kerkouane — Kerkouane (30 TND)</option>
+                                    <option value="A04" data-prix="25" data-titre="Randonnée découverte — Djebel Abderrahmane">Randonnée découverte — Djebel Abderrahmane (25 TND)</option>
+                                    <option value="A05" data-prix="40" data-titre="Circuit du littoral — Kélibia">Circuit du littoral — Kélibia (40 TND)</option>
+                                    <option value="A06" data-prix="25" data-titre="Peinture sur céramique — Nabeul">Peinture sur céramique — Nabeul (25 TND)</option>
+                                    <option value="A07" data-prix="15" data-titre="Découverte d'un marché local — Nabeul">Découverte d'un marché local — Nabeul (15 TND)</option>
+                                    <option value="A08" data-prix="30" data-titre="Promenade photographique — Hammamet">Promenade photographique — Hammamet (30 TND)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="date-souhaitee" class="form-label">Date souhaitée *</label>
+                                <input type="date" id="date-souhaitee" class="form-control" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="participants" class="form-label">Participants (1 à 6) *</label>
+                                <input type="number" id="participants" class="form-control" min="1" max="6" value="1" required>
+                            </div>
+                            <div class="col-12">
+                                <span class="form-label d-block">Type de participation *</span>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="typeParticipation" id="type-individuel" value="Individuel" checked>
+                                    <label class="form-check-label" for="type-individuel">Individuel</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="typeParticipation" id="type-famille" value="Famille">
+                                    <label class="form-check-label" for="type-famille">Famille</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="typeParticipation" id="type-groupe" value="Groupe">
+                                    <label class="form-check-label" for="type-groupe">Groupe</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <label for="commentaire" class="form-label">Commentaire</label>
+                                <textarea id="commentaire" class="form-control" rows="3"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="acceptation" required>
+                                    <label class="form-check-label" for="acceptation">
+                                        J'accepte les conditions de simulation de réservation *
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12 d-flex flex-wrap gap-2 pt-2">
+                                <button type="submit" class="btn btn-primary">Valider la simulation</button>
+                                <button type="reset" id="btn-reset" class="btn btn-outline-secondary">Réinitialiser</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card p-3 mb-3">
+                        <h2 class="h5 mb-3">Calcul du tarif</h2>
+                        <p class="mb-1">Prix unitaire : <strong id="prix-unitaire">20 TND</strong></p>
+                        <p class="mb-1">Sous-total : <strong id="sous-total">20 TND</strong></p>
+                        <p class="mb-1">Remise (10 % dès 4 pers.) : <strong id="remise">0 TND</strong></p>
+                        <hr>
+                        <p class="mb-0 fs-5">Total : <strong id="total">20 TND</strong></p>
+                    </div>
+                    <div id="zone-erreur" class="alert alert-danger d-none" role="alert">
+                    </div>
+                    <div id="zone-recapitulatif" class="alert alert-success d-none" role="alert">
+                        <h2 class="h5">Récapitulatif de la simulation</h2>
+                        <p class="mb-1">Activité : <strong id="recap-activite"></strong></p>
+                        <p class="mb-1">Date : <strong id="recap-date"></strong></p>
+                        <p class="mb-1">Participants : <strong id="recap-participants"></strong></p>
+                        <p class="mb-1">Sous-total : <strong id="recap-sous-total"></strong></p>
+                        <p class="mb-1">Remise : <strong id="recap-remise"></strong></p>
+                        <p class="mb-2">Total : <strong id="recap-total"></strong></p>
+                        <p class="mb-0 small">Simulation enregistrée localement à l'écran : aucune réservation réelle n'a été effectuée.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
     <footer class="bg-dark text-white py-4 mt-5">
-    <div class="container">
-        <div class="row">
-            <!-- Présentation du site -->
-            <div class="col-md-6 mb-3">
-                <h5>Cap Bon Explorer</h5>
-                <p>
-                    Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
-                </p>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>Cap Bon Explorer</h5>
+                    <p>
+                        Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
+                    </p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
+                        <li>Email : contact@capbonexplorer.tn</li>
+                        <li>Tél : +216 72 000 000</li>
+                    </ul>
+                    <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
+                    <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+                </div>
             </div>
-            <!-- Informations pour contact -->
-            <div class="col-md-6 mb-3">
-                <h5>Contact</h5>
-                <ul class="list-unstyled">
-                    <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
-                    <li>Email : contact@capbonexplorer.tn</li>
-                    <li>Tél : +216 72 000 000</li>
-                </ul>
-                <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
-                <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Cap Bon Explorer</p>
             </div>
         </div>
-        <hr>
-        <div class="text-center">
-            <p class="mb-0">&copy; 2026 Cap Bon Explorer</p><!--&copy; pour afficher le symbole copyright-->
-        </div>
-    </div>
-</footer>
+    </footer>
     <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="reservation.js"></script>
 </body>
 </html>

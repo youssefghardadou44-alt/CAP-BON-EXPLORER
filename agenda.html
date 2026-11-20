@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap Bon Explorer · Accueil</title>
+    <title>Cap Bon Explorer · Agenda</title>
     <link rel="stylesheet" href="vendor/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -29,44 +29,109 @@
                 </div>
             </div>
         </nav>
-        <div class="image-voyage text-white d-flex align-items-center">
-            <div class="container">
-                <span class="badge badge-voyage mb-3">Voyage &amp; Découverte · Cap Bon</span> <!--&amp; pour afficher "&"-->
-                <h1 class="display-4 fw-bold">Cap Bon Explorer</h1>
-                <p class="lead mb-4">Découvrez les beaux paysages, l'histoire et les traditions du Cap Bon. Choisissez une activité et préparez votre visite facilement !</p>
-                <a href="activites.html" class="btn btn-voyage btn-lg">Découvrir les activités</a>
-            </div>
-        </div>
     </header>
-    <main></main>
+    <main>
+        <section class="container my-5">
+            <h1 class="text-center mb-3">Agenda des événements</h1>
+            <p class="text-center text-muted mb-4">
+                Consultez les prochaines sorties et ateliers programmés dans le Cap Bon pour organiser votre visite selon vos disponibilités.
+            </p>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <caption>Agenda indicatif des événements et activités du Cap Bon</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Date</th>
+                            <th scope="col">Activité</th>
+                            <th scope="col">Heure</th>
+                            <th scope="col">Lieu</th>
+                            <th scope="col">Tarif</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>05/12/2026</td>
+                            <td>Promenade photographique</td>
+                            <td>09:30</td>
+                            <td>Hammamet</td>
+                            <td>30 TND</td>
+                        </tr>
+                        <tr>
+                            <td>12/12/2026</td>
+                            <td>Initiation à la poterie</td>
+                            <td>10:00</td>
+                            <td>Nabeul</td>
+                            <td>35 TND</td>
+                        </tr>
+                        <tr>
+                            <td>19/12/2026</td>
+                            <td>Randonnée découverte</td>
+                            <td>08:30</td>
+                            <td>Cap Bon</td>
+                            <td>25 TND</td>
+                        </tr>
+                        <tr>
+                            <td>09/01/2027</td>
+                            <td>Découverte de la médina</td>
+                            <td>10:00</td>
+                            <td>Nabeul</td>
+                            <td>20 TND</td>
+                        </tr>
+                        <tr>
+                            <td>16/01/2027</td>
+                            <td>Peinture sur céramique</td>
+                            <td>14:00</td>
+                            <td>Nabeul</td>
+                            <td>25 TND</td>
+                        </tr>
+                        <tr>
+                            <td>23/01/2027</td>
+                            <td>Découverte du marché local</td>
+                            <td>09:00</td>
+                            <td>Nabeul</td>
+                            <td>15 TND</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="container my-5">
+            <h2 class="h4 mb-3">Prochaines expériences</h2>
+            <p>
+                Envie de voir l'ensemble du catalogue ou de préparer votre sortie dès maintenant ?
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+                <a href="activites.html" class="btn btn-outline-primary">Voir toutes les activités</a>
+                <a href="reservation.html" class="btn btn-primary">Simuler une réservation</a>
+            </div>
+        </section>
+    </main>
     <footer class="bg-dark text-white py-4 mt-5">
-    <div class="container">
-        <div class="row">
-            <!-- Présentation du site -->
-            <div class="col-md-6 mb-3">
-                <h5>Cap Bon Explorer</h5>
-                <p>
-                    Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
-                </p>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>Cap Bon Explorer</h5>
+                    <p>
+                        Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
+                    </p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
+                        <li>Email : contact@capbonexplorer.tn</li>
+                        <li>Tél : +216 72 000 000</li>
+                    </ul>
+                    <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
+                    <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+                </div>
             </div>
-            <!-- Informations pour contact -->
-            <div class="col-md-6 mb-3">
-                <h5>Contact</h5>
-                <ul class="list-unstyled">
-                    <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
-                    <li>Email : contact@capbonexplorer.tn</li>
-                    <li>Tél : +216 72 000 000</li>
-                </ul>
-                <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
-                <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Cap Bon Explorer</p>
             </div>
         </div>
-        <hr>
-        <div class="text-center">
-            <p class="mb-0">&copy; 2026 Cap Bon Explorer</p><!--&copy; pour afficher le symbole copyright-->
-        </div>
-    </div>
-</footer>
+    </footer>
     <script src="vendor/bootstrap.bundle.min.js"></script>
 </body>
 </html>

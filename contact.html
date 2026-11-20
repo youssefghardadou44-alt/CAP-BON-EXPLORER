@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap Bon Explorer · Accueil</title>
+    <title>Cap Bon Explorer · Contact et FAQ</title>
     <link rel="stylesheet" href="vendor/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -29,44 +29,169 @@
                 </div>
             </div>
         </nav>
-        <div class="image-voyage text-white d-flex align-items-center">
-            <div class="container">
-                <span class="badge badge-voyage mb-3">Voyage &amp; Découverte · Cap Bon</span> <!--&amp; pour afficher "&"-->
-                <h1 class="display-4 fw-bold">Cap Bon Explorer</h1>
-                <p class="lead mb-4">Découvrez les beaux paysages, l'histoire et les traditions du Cap Bon. Choisissez une activité et préparez votre visite facilement !</p>
-                <a href="activites.html" class="btn btn-voyage btn-lg">Découvrir les activités</a>
-            </div>
-        </div>
     </header>
-    <main></main>
+
+    <main>
+        <section class="container my-5">
+            <h1 class="text-center mb-3">Contact et FAQ</h1>
+            <p class="text-center text-muted mb-5">
+                Retrouvez nos coordonnées à Nabeul, nos horaires d'accueil, les réponses aux questions fréquentes et un formulaire de message.
+            </p>
+
+            <div class="row g-4 mb-5">
+                <!-- Nous contacter + horaires -->
+                <div class="col-lg-6">
+                    <div class="card h-100 p-4">
+                        <h2 class="h4 mb-3">Nous contacter</h2>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-1"><strong>Adresse :</strong> Avenue Habib Bourguiba, 8000 Nabeul, Tunisie</li>
+                            <li class="mb-1"><strong>Téléphone :</strong> +216 72 000 000</li>
+                            <li class="mb-1"><strong>E-mail :</strong> contact@capbonexplorer.tn</li>
+                        </ul>
+
+                        <h3 class="h5 mb-2">Horaires d'accueil</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item px-0">Lundi – Vendredi : 09h00 – 17h00</li>
+                            <li class="list-group-item px-0">Samedi : 09h00 – 13h00</li>
+                            <li class="list-group-item px-0">Dimanche : Fermé</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Illustration / carte statique -->
+                <div class="col-lg-6">
+                    <div class="card h-100 p-4">
+                        <h2 class="h4 mb-3">Point d'accueil — Nabeul</h2>
+                        <img src="images/la-medina.png" class="img-fluid rounded mb-2" style="max-height: 220px; width: 100%; object-fit: cover;" alt="Illustration de Nabeul et de la région du Cap Bon">
+                        <p class="text-muted small mb-0">
+                            Bureau d'information situé au cœur de Nabeul, point de départ de plusieurs visites et ateliers dans le Cap Bon.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion Bootstrap -->
+            <div class="mb-5">
+                <h2 class="h4 mb-3">Questions fréquentes (FAQ)</h2>
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
+                                Les réservations sur le site sont-elles réelles ?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Non, le simulateur affiche un récapitulatif local à l'écran à titre démonstratif : aucune réservation réelle ni aucun paiement n'est effectué.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                Comment fonctionne la remise pour les groupes ?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Une remise de 10 % s'applique automatiquement sur le sous-total dès 4 participants (jusqu'à 6 participants maximum par simulation).
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                Faut-il un niveau particulier pour les ateliers d'artisanat ?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Non, les initiations à la poterie et à la peinture sur céramique à Nabeul sont accessibles aux débutants et encadrées pas à pas.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                Que prévoir pour les sorties nature et randonnées ?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Il est conseillé de porter des chaussures confortables adaptées à la marche, d'emporter de l'eau et de vous protéger du soleil selon la saison.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mini-formulaire de contact -->
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="h4 mb-3">Envoyer un message</h2>
+                    <form id="form-contact">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="contact-nom" class="form-label">Nom *</label>
+                                <input type="text" id="contact-nom" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="contact-email" class="form-label">Adresse e-mail *</label>
+                                <input type="email" id="contact-email" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="contact-sujet" class="form-label">Sujet *</label>
+                                <input type="text" id="contact-sujet" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="contact-message" class="form-label">Message *</label>
+                                <textarea id="contact-message" class="form-control" rows="4" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div id="confirmation-contact" class="alert alert-success d-none mt-3" role="alert">
+                        Message simulé envoyé localement à l'écran : aucune donnée n'a été transmise à un serveur.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="bg-dark text-white py-4 mt-5">
-    <div class="container">
-        <div class="row">
-            <!-- Présentation du site -->
-            <div class="col-md-6 mb-3">
-                <h5>Cap Bon Explorer</h5>
-                <p>
-                    Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
-                </p>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>Cap Bon Explorer</h5>
+                    <p>
+                        Votre guide de voyage et d'activités pour découvrir les plages, l'histoire et l'artisanat du Cap Bon.
+                    </p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
+                        <li>Email : contact@capbonexplorer.tn</li>
+                        <li>Tél : +216 72 000 000</li>
+                    </ul>
+                    <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
+                    <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+                </div>
             </div>
-            <!-- Informations pour contact -->
-            <div class="col-md-6 mb-3">
-                <h5>Contact</h5>
-                <ul class="list-unstyled">
-                    <li>Adresse : Nabeul, Cap Bon, Tunisie</li>
-                    <li>Email : contact@capbonexplorer.tn</li>
-                    <li>Tél : +216 72 000 000</li>
-                </ul>
-                <p class="mb-2">Pour nous contacter ou voir plus de détails :</p>
-                <a href="contact.html" class="btn btn-light btn-sm">Cliquer ici</a>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Cap Bon Explorer</p>
             </div>
         </div>
-        <hr>
-        <div class="text-center">
-            <p class="mb-0">&copy; 2026 Cap Bon Explorer</p><!--&copy; pour afficher le symbole copyright-->
-        </div>
-    </div>
-</footer>
+    </footer>
+
     <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>

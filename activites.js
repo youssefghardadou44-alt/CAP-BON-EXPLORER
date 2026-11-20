@@ -36,3 +36,16 @@ function miseajouractivites() {
 
 recherche.addEventListener("input", miseajouractivites);
 categorieselect.addEventListener("change", miseajouractivites);
+
+//modal bootstrap//
+let titreModal = document.getElementById("titreModalActivite");
+let infosModal = document.getElementById("infosModalActivite");
+let descModal = document.getElementById("descModalActivite");
+let boutonsDetails = document.querySelectorAll(".btn-details");
+for (let i = 0; i < boutonsDetails.length; i++) {
+    boutonsDetails[i].addEventListener("click", function () {
+        titreModal.innerText = this.dataset.titre;
+        infosModal.innerText = this.dataset.infos;
+        descModal.innerText = this.dataset.description;
+    });
+}
